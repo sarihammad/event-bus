@@ -1,0 +1,5 @@
+#pragma once
+
+#define EVENTBUS_VERSION_MAJOR 0
+#define EVENTBUS_VERSION_MINOR 1
+#define EVENTBUS_VERSION_PATCH 0
